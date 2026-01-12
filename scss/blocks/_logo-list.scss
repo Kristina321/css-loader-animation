@@ -1,0 +1,149 @@
+.logo-list {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  width: 100%;
+  height: 100%;
+
+  &__item {
+    position: absolute;
+    opacity: 0;
+    transform: scale(3);
+    filter: blur(10px);
+    animation: logo 7s ease-out forwards;
+
+    &--city {
+      top: 0;
+      left: 110%;
+    }
+
+    &--etalon {
+      top: 50%;
+      left: -100px;
+      animation-delay: 0.7s;
+    }
+
+    &--gals {
+      top: 110%;
+      left: 25%;
+      animation-delay: 1.4s;
+    }
+
+    &--ingrad {
+      top: 110%;
+      left: 80%;
+      animation-delay: 2.1s;
+    }
+
+    &--alcon {
+      top: -10px;
+      left: 10%;
+      animation-delay: 2.8s;
+    }
+
+    &--coldy {
+      top: -10px;
+      left: 80%;
+      animation-delay: 3.5s;
+    }
+
+    &--forma {
+      top: 110%;
+      left: 60%;
+      animation-delay: 4.2s;
+    }
+
+    &--sminex {
+      top: -10px;
+      left: 35%;
+      animation-delay: 4.9s;
+    }
+
+    &--veren {
+      top: 110%;
+      left: -10px;
+      animation-delay: 5.6s;
+    }
+
+    &--wafi {
+      top: -5px;
+      left: 50%;
+      animation-delay: 6.3s;
+    }
+
+    &--aeon {
+      top: 50%;
+      left: 110%;
+      animation-delay: 7s;
+    }
+
+    &--snegiri {
+      top: 110%;
+      left: 75%;
+      animation-delay: 7.7s;
+    }
+
+    &--whitemark {
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(8);
+      animation: whitemark 8.5s ease-out forwards 12.5s;
+    }
+  }
+
+  &__icon {
+    display: block;
+  }
+}
+
+@keyframes logo {
+  0% {
+    transform: scale (3);
+    filter: blur(10px);
+    opacity: 0;
+  }
+
+  50% {
+    filter: blur(0);
+    opacity: 1;
+  }
+
+  100% {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.4);
+    opacity: 0;
+    filter: blur(0);
+  }
+}
+
+@keyframes whitemark {
+  0% {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(8);
+  }
+
+  40% {
+    filter: blur(0);
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  45%,
+  75% {
+    opacity: 0;
+  }
+
+  60%,
+  80% {
+    opacity: 1;
+  }
+
+  100% {
+    filter: blur(0);
+    transform: scale(1);
+    opacity: 0;
+  }
+}
